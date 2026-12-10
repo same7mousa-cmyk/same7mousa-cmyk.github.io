@@ -1,0 +1,320 @@
+{
+  "$schema": "https://raw.githubusercontent.com/jsonresume/resume-schema/v1.0.0/schema.json",
+  "basics": {
+    "name": "Eng. Sameh Moussa",
+    "label": "Strategic PMO • Digital Transformation • AI Governance Consultant (20 Years KSA & GCC)",
+    "image": "https://same7mousa-cmyk.github.io/assets/og-preview.png",
+    "email": "sameh@samehinsights.com",
+    "url": "https://samehinsights.com",
+    "summary": "Executive Consultant and Portfolio Leader with 20 years of GCC enterprise experience across AI Governance & Risk, Digital Transformation & Portfolio Strategy, and Strategic PMO / SMO Leadership. Governs a 90M SAR digital portfolio (157 IT projects in 2024) across 12 departments and 1,800 IT users at Saudi Irrigation Organization (SIO), supporting DGA Qiyas 2024 (89.06%, #24 of 235) and ISO/IEC 22301:2019 certification while saving 40+ administrative hours monthly via Power BI executive scorecards.",
+    "location": {
+      "countryCode": "SA",
+      "region": "Saudi Arabia (KSA) & GCC"
+    },
+    "profiles": [
+      {
+        "network": "LinkedIn",
+        "username": "samehmoussa",
+        "url": "https://www.linkedin.com/in/samehmoussa/"
+      },
+      {
+        "network": "GitHub",
+        "username": "same7mousa-cmyk",
+        "url": "https://github.com/same7mousa-cmyk"
+      },
+      {
+        "network": "X",
+        "username": "SamehInsights",
+        "url": "https://twitter.com/SamehInsights"
+      },
+      {
+        "network": "SamehInsights",
+        "username": "samehinsights.com",
+        "url": "https://samehinsights.com"
+      },
+      {
+        "network": "Interactive Multi-Track CV",
+        "username": "same7mousa-cmyk.github.io",
+        "url": "https://same7mousa-cmyk.github.io/"
+      }
+    ]
+  },
+  "work": [
+    {
+      "name": "Saudi Irrigation Organization (SIO)",
+      "location": "Saudi Arabia (KSA)",
+      "position": "Strategic Planning & Cost Efficiency Consultant | Portfolio Strategy & Governance",
+      "startDate": "2025-08",
+      "summary": "Enterprise portfolio strategy, AI governance roadmap execution, Target Operating Model (TOM) design, and Vision 2030 benefits realization across 12 departments (1,800 IT users).",
+      "highlights": [
+        "Directed Agentic AI workflows for SAP S/4HANA across 12 departments (1,800 IT users), enforcing HITL oversight, tool access limits, PDPL privacy checks, prompt injection testing, and hallucination/groundedness thresholds to raise utilization 20%.",
+        "Authored SIO's 12-month, 5-pillar Digital & AI Governance Roadmap embedding NIST AI RMF controls, ISO 31000 gating, model/concept drift & data hygiene checks, and vendor AI criteria (2 controls in pilot review).",
+        "Applied weighted multi-criteria scoring and 70-20-10 portfolio balancing to evaluate 8 IT, digital, and AI portfolio proposals against SDAIA, PDPL, NDMO, DGA, and EXPRO compliance gates (flagging 3, pausing 4, driving 1 full redesign).",
+        "Designed a Target Operating Model (TOM) and APQC / BPR process architecture and standardized Balanced Scorecard KPI/KRI/OKR governance across 50+ policy and SOP indicators (PMBOK, COBIT 5), cutting monthly Steering Committee reporting prep from 5 to 2 working days."
+      ]
+    },
+    {
+      "name": "Saudi Irrigation Organization (SIO)",
+      "location": "Saudi Arabia (KSA)",
+      "position": "IT-PMO Consultant",
+      "startDate": "2024-08",
+      "endDate": "2025-07",
+      "summary": "Enterprise IT-PMO governance, TOGAF architecture alignment, and Power BI executive scorecard automation across a 90M SAR digital portfolio.",
+      "highlights": [
+        "Governed a 90M SAR digital portfolio (157 IT projects in 2024, up from 61 in 2023) for 1,800 IT users, running formal resource capacity planning across 90+ IT staff and 70+ delivery professionals.",
+        "Replaced manual weekly Excel rollups (Oct 2024 AS-IS PMMM baseline: 13% PM tool maturity, 31% document control, 38% lifecycle, 60% project selection) with Power BI executive scorecards, saving 40+ administrative hours monthly.",
+        "Governed the 137-day migration (Sep 2024 – Mar 2025) of 100,000 documents onto OpenText Extended ECM for SAP, negotiating DGA data sovereignty SLAs that cut cloud archiving costs by 30%.",
+        "Prioritized the 16M SAR FY2025 cybersecurity budget scope (8 branches, 875 devices, 198 servers, 2 data centers), securing full Executive Committee approval.",
+        "Delivered audit-ready reporting supporting SIO's ISO/IEC 22301:2019 certification (Nov 2024) and DGA Qiyas 2024 score (89.06%, #24 of 235 entities), and automated SQL RAID tracking."
+      ]
+    },
+    {
+      "name": "ROSMIMAN",
+      "location": "EMEA Region",
+      "position": "EMEA Region Digital Transformation Consultant",
+      "startDate": "2023-03",
+      "endDate": "2024-07",
+      "summary": "Regional digital transformation roadmapping, future-state operating model design, and multi-site Lean ERP delivery.",
+      "highlights": [
+        "Defined future-state operating models, PMO Value Ring frameworks, BPR workflows, and digital roadmaps cutting enterprise rollout cycles by 30% (10 to 7 weeks).",
+        "Directed a multi-site Lean Six Sigma and Lean ERP transformation cutting annual operating overhead by 40% (1.5M to 900K SAR) and process lead times by 20% (10 to 8 days).",
+        "Advanced capability maturity by 3 levels and secured a 95% user adoption rate through structured Organizational Change Management (OCM) execution protocols."
+      ]
+    },
+    {
+      "name": "ESG",
+      "location": "MEA Region",
+      "position": "MEA Region Senior IT Projects Manager",
+      "startDate": "2018-05",
+      "endDate": "2023-02",
+      "summary": "Regional digital delivery, predictive workflow automation, and distributed Agile/SAFe portfolio execution.",
+      "highlights": [
+        "Grew digital channel revenue by 25% in 12 months ($1.2M to $1.5M) via CRM, CX journey redesign, and e-commerce integrations.",
+        "Cut annual workflow production costs by 15% ($1.0M to $850K) using RPA and predictive automation models.",
+        "Delivered 220+ executive reports and dashboards to 2,200 end users and sustained a 35% sprint velocity gain (20 to 27 story points per team) across 4 Scrum teams (27 professionals) in 6 locations using SAFe, Jira, Jira Align, and Confluence."
+      ]
+    },
+    {
+      "name": "SALEHIYA HEALTHCARE",
+      "location": "Saudi Arabia (KSA)",
+      "position": "KSA Strategic IT PMO Lead (Olympus/PACS)",
+      "startDate": "2010-02",
+      "endDate": "2018-03",
+      "summary": "8 years leading KSA Strategic IT PMO across tier-1 Saudi healthcare institutions.",
+      "highlights": [
+        "Led enterprise PMO governance across 18 tier-1 hospital accounts (including King Faisal Specialist Hospital and Royal Commission Medical Center), architecting 32 HIS/PACS projects across 122 operating rooms.",
+        "Cut commissioning defects by 22% under TUV standards, enforced ITIL-based SLAs, coached 5 engineers to PMP and ACMP certifications, and earned a Project Management Recommendation from the Royal Commission at Yanbu (RCMC)."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "London Institute of Business & Technology",
+      "area": "Business Administration & Operations",
+      "studyType": "Mini MBA"
+    },
+    {
+      "institution": "Mansoura University",
+      "area": "Neural Networks",
+      "studyType": "Master of Science (M.Sc.)"
+    },
+    {
+      "institution": "Mansoura University",
+      "area": "Systems Analysis and Design",
+      "studyType": "Bachelor of Applied Science (B.Sc.)"
+    }
+  ],
+  "certificates": [
+    {
+      "name": "Saudi Council of Engineers (SCE) - Registered Computer Information Systems Specialist (Valid through Aug 2027)",
+      "issuer": "Saudi Council of Engineers (SCE)",
+      "url": "https://samehinsights.com/certificates"
+    },
+    {
+      "name": "PMP - Project Management Professional",
+      "issuer": "PMI",
+      "url": "https://samehinsights.com/certificates"
+    },
+    {
+      "name": "PRINCE2 Foundation - Project Management",
+      "issuer": "PeopleCert / AXELOS",
+      "url": "https://samehinsights.com/certificates"
+    },
+    {
+      "name": "Certified PMO Professional",
+      "issuer": "IABFM",
+      "url": "https://samehinsights.com/certificates"
+    },
+    {
+      "name": "ITIL 4 Leader - Digital and IT Strategy",
+      "issuer": "PeopleCert / AXELOS",
+      "url": "https://samehinsights.com/certificates"
+    },
+    {
+      "name": "COBIT 5 Foundation - IT Governance",
+      "issuer": "ISACA / COBIT",
+      "url": "https://samehinsights.com/certificates"
+    },
+    {
+      "name": "KPI Professional (KPIP)",
+      "issuer": "The KPI Institute",
+      "url": "https://samehinsights.com/certificates"
+    },
+    {
+      "name": "Certified OKR Professional",
+      "issuer": "The KPI Institute",
+      "url": "https://samehinsights.com/certificates"
+    },
+    {
+      "name": "ACMP - Association of Change Management Professionals (Coach Level Experience)",
+      "issuer": "ACMP",
+      "url": "https://samehinsights.com/certificates"
+    },
+    {
+      "name": "CPHIMS - Certified Professional in Healthcare Information and Management Systems",
+      "issuer": "HIMSS",
+      "url": "https://samehinsights.com/certificates"
+    }
+  ],
+  "publications": [
+    {
+      "name": "The Algorithmic PMO: Stop Looking in the Rearview Mirror",
+      "publisher": "Institute of Project Management (IPM)",
+      "url": "https://instituteprojectmanagement.com/blog/the-algorithmic-pmo/",
+      "summary": "Featured executive publication on predictive and AI-enabled PMO governance."
+    },
+    {
+      "name": "The Gate Review — Executive LinkedIn Newsletter",
+      "publisher": "Eng. Sameh Moussa (LinkedIn)",
+      "url": "https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7531096907964702720",
+      "summary": "Executive briefings on Stage-Gate Governance, Strategic PMO, Digital Transformation, and AI Governance."
+    },
+    {
+      "name": "Replacing your strategy and analytics teams with AI will wreck your decision-making.",
+      "publisher": "Sameh Insights",
+      "url": "https://samehinsights.com/articles/ai-and-strategy-judgment",
+      "summary": "Why Human-in-the-Loop (HITL) strategic judgment cannot be delegated to autonomous AI models."
+    },
+    {
+      "name": "The 'Godfather of AI' Warns: 6 Shocking Truths About Our Future",
+      "publisher": "Sameh Insights",
+      "url": "https://samehinsights.com/articles/the-ai-warning",
+      "summary": "Executive AI risk, safety guardrails, and governance takeaways (Arabic edition at https://samehinsights.com/resources/6)."
+    },
+    {
+      "name": "Value Engineering: The Strategic Blueprint for Vision 2030",
+      "publisher": "Sameh Insights",
+      "url": "https://samehinsights.com/articles/strategic-efficiency",
+      "summary": "Connecting capital discipline, cost efficiency, and Vision 2030 value realization."
+    },
+    {
+      "name": "The Strategic Guide to Leading Multi-Generational Teams",
+      "publisher": "Sameh Insights",
+      "url": "https://samehinsights.com/articles/modern-leadership",
+      "summary": "Organizational Change Management and leadership alignment across enterprise delivery teams (Arabic edition at https://samehinsights.com/resources/diclmg2mfv)."
+    },
+    {
+      "name": "Operational Excellence: The Ultimate Strategy for Efficiency and Quality",
+      "publisher": "Sameh Insights",
+      "url": "https://samehinsights.com/resources/operational-excellence",
+      "summary": "Executive blueprint on process redesign, lean execution, and sustainable operational quality."
+    },
+    {
+      "name": "If your executive dashboard starts in a spreadsheet, it is already late.",
+      "publisher": "Sameh Insights",
+      "url": "https://samehinsights.com/articles/from-excel-rollups-to-executive-scorecards",
+      "summary": "Transitioning from manual weekly Excel rollups to automated executive scorecards."
+    },
+    {
+      "name": "The biggest lie in consulting is that governance slows work down.",
+      "publisher": "Sameh Insights",
+      "url": "https://samehinsights.com/articles/governance-does-not-slow-work",
+      "summary": "How supportive and directive PMO stage-gates accelerate delivery predictability."
+    },
+    {
+      "name": "Most portfolio problems are visible months before the status report says so.",
+      "publisher": "Sameh Insights",
+      "url": "https://samehinsights.com/articles/why-pmos-fail-at-reporting-not-at-delivery",
+      "summary": "Leading portfolio risk indicators versus lagging status reporting."
+    }
+  ],
+  "skills": [
+    {
+      "name": "AI Governance & Risk",
+      "keywords": [
+        "NIST AI RMF",
+        "SDAIA AI Ethics Principles",
+        "NDMO & PDPL Data Privacy",
+        "ISO 31000 AI Risk Gating",
+        "Model Risk Management (MRM)",
+        "Agentic AI Oversight & Guardrails",
+        "Human-in-the-Loop (HITL)",
+        "Red Teaming & Adversarial Testing",
+        "Prompt Injection Testing",
+        "Hallucination & Groundedness Evaluation",
+        "Model/Concept Drift & Data Hygiene",
+        "Vendor AI Risk Assessment"
+      ]
+    },
+    {
+      "name": "Digital Transformation & Enterprise Architecture",
+      "keywords": [
+        "CIO Advisory",
+        "Vision 2030 & VRP Execution",
+        "Target Operating Model (TOM) Design",
+        "TOGAF Enterprise Architecture",
+        "Business Process Reengineering (BPR) & APQC",
+        "Lean Six Sigma & Lean ERP",
+        "70-20-10 Portfolio Balancing",
+        "Multi-Criteria Portfolio Scoring",
+        "Cloud Adoption & Data Sovereignty (Azure, AWS)",
+        "Data Governance & Data Quality",
+        "CX Journey Mapping",
+        "Forward Deployed Engineering (FDE)",
+        "RPA & Predictive Automation"
+      ]
+    },
+    {
+      "name": "Strategic PMO & Delivery Governance",
+      "keywords": [
+        "Strategic Portfolio Management (SPM)",
+        "Supportive & Directive PMO Governance",
+        "PMO Value Ring & PMMM Maturity",
+        "Stage-Gate Governance & Portfolio Intake",
+        "Resource Capacity Planning",
+        "Benefits Realization & Budget Control",
+        "PMBOK, PRINCE2, SAFe (Agile/Hybrid/Scrum)",
+        "ITIL 4 & COBIT 5",
+        "Balanced Scorecard (KPI/KRI/OKR)",
+        "ADKAR & ACMP Change Management",
+        "RAID Management",
+        "DGA (NORA/SEAM/Qiyas), NCA-ECC, EXPRO Compliance",
+        "ISO/IEC 22301:2019 & TUV Standards"
+      ]
+    },
+    {
+      "name": "Enterprise Platforms & Analytics",
+      "keywords": [
+        "SAP S/4HANA (Adoption & AI Agent Governance)",
+        "OpenText Extended ECM",
+        "Power BI",
+        "SQL",
+        "Jira & Jira Align",
+        "Confluence",
+        "MS Project",
+        "Smartsheet",
+        "Microsoft Azure & AWS"
+      ]
+    }
+  ],
+  "languages": [
+    {
+      "language": "Arabic",
+      "fluency": "Native"
+    },
+    {
+      "language": "English",
+      "fluency": "Full Professional Proficiency"
+    }
+  ]
+}

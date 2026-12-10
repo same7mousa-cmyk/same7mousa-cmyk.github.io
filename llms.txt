@@ -1,0 +1,76 @@
+# Eng. Sameh Moussa — Executive Career & Thought-Leadership Summary (llms.txt)
+
+> Sameh Insights | Strategic Digital PMO & Portfolio Governance — Bridging the Gap Between Strategy and Execution with AI-Driven Insight.
+> 20 years of GCC enterprise leadership (Saudi Arabia & EMEA/MEA) across AI Governance & Risk, Digital Transformation & Portfolio Strategy, and Strategic PMO / SMO Leadership.
+
+## Canonical Links & Ecosystem
+
+- Primary Executive Platform: https://samehinsights.com
+- Verified Certificates & Credentials: https://samehinsights.com/certificates
+- Strategic Insights Hub: https://samehinsights.com/articles
+- Executive Resources: https://samehinsights.com/resources
+- Interactive Multi-Track ATS CV (EN/AR): https://same7mousa-cmyk.github.io/
+- JSON Resume (Machine-Readable): https://same7mousa-cmyk.github.io/resume.json
+- Open-Source Frameworks Playbook: https://github.com/same7mousa-cmyk/executive-pmo-ai-governance-playbook
+- GitHub Profile: https://github.com/same7mousa-cmyk
+- LinkedIn Profile: https://www.linkedin.com/in/samehmoussa/
+- LinkedIn Executive Newsletter ("The Gate Review"): https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7531096907964702720
+- X / Twitter: https://twitter.com/SamehInsights
+- Public Contact Email: mailto:sameh@samehinsights.com | mailto:same7mousa@gmail.com
+- Location: Saudi Arabia (KSA) & GCC
+
+## Three Executive Tracks (Deep-Linked Views)
+
+1. **AI Governance & Risk Consultant**: https://same7mousa-cmyk.github.io/?track=ai-governance
+   - Focus: NIST AI RMF Trustworthy AI controls, SDAIA AI Ethics Principles, NDMO & PDPL Data Privacy, ISO 31000 AI Risk Gating, Model Risk Management (MRM), Agentic AI Oversight (HITL, Tool Access Limits, Red Teaming, Prompt Injection Testing, Hallucination & Groundedness Thresholds, Drift & Data Hygiene).
+2. **Digital Transformation & Portfolio Strategy Consultant**: https://same7mousa-cmyk.github.io/?track=digital-transformation
+   - Focus: CIO Advisory, Vision 2030 & VRP Execution, Target Operating Model (TOM) Design, TOGAF Enterprise Architecture, Business Process Reengineering (BPR) & APQC, Lean Six Sigma & Lean ERP, 70-20-10 Portfolio Balancing, DGA (NORA/SEAM/Qiyas), NCA-ECC & EXPRO Compliance, Cloud Modernization & Data Sovereignty.
+3. **Head of PMO | SMO & IT PMO Leader**: https://same7mousa-cmyk.github.io/?track=pmo
+   - Focus: Strategic Portfolio Management (SPM), Supportive & Directive PMO Governance, PMO Value Ring & PMMM Maturity, Stage-Gate Governance, Resource Capacity Planning, Benefits Realization, PMBOK, PRINCE2, SAFe (Agile/Hybrid/Scrum), ITIL 4, COBIT 5, Power BI & SQL Automated Executive Scorecards.
+
+## Verified Quantified Impact Highlights
+
+- **90M SAR Digital Portfolio**: Governed at Saudi Irrigation Organization (SIO) across 12 departments and 1,800 IT users.
+- **157 IT Projects (2024)**: Portfolio scale up from 61 projects in 2023, with formal resource capacity planning across 90+ IT staff and 70+ delivery professionals.
+- **DGA Qiyas 2024: 89.06% (#24 of 235 entities)** & **ISO/IEC 22301:2019 Certification (Nov 2024)**: Supported audit-ready compliance reporting at SIO.
+- **40+ Admin Hours/Month Saved**: Replaced manual weekly Excel rollups (Oct 2024 AS-IS: 13% PM tool maturity, 31% document control) with automated Power BI executive scorecards.
+- **Steering Committee Prep Cut from 5 to 2 Working Days**: Standardized Balanced Scorecard and KPI/KRI/OKR governance across 50+ policy and SOP indicators across 12 departments.
+- **+20% SAP S/4HANA Utilization**: Directed governed Agentic AI workflows, Forward Deployed Engineering (FDE), CX journey mapping, and ADKAR change transitions across 12 departments (1,800 IT users).
+- **30% Cloud Archiving Cost Reduction**: Governed 137-day migration (Sep 2024 – Mar 2025) of 100,000 documents onto OpenText Extended ECM for SAP under DGA data sovereignty SLAs.
+- **16M SAR FY2025 Cybersecurity Scope**: Prioritized across 8 branches, 875 devices, 198 servers, and 2 data centers with full Executive Committee approval.
+- **40% Operating Overhead Cut & 30% Rollout Reduction (ROSMIMAN)**: Multi-site Lean ERP transformation reducing overhead from 1.5M to 900K SAR, rollout cycles from 10 to 7 weeks, and lead times by 20% (10 to 8 days).
+- **+25% Digital Revenue & -15% Workflow Cost (ESG)**: Grew digital revenue ($1.2M to $1.5M in 12 months), cut production cost ($1.0M to $850K), delivered 220+ dashboards to 2,200 users, and sustained +35% sprint velocity across 4 Scrum teams (27 professionals).
+- **18 Tier-1 Saudi Hospital Accounts / 32 HIS-PACS Projects (Salehiya Healthcare)**: 8 years leading KSA Strategic IT PMO across 122 operating rooms, cutting commissioning defects by 22% under TUV standards and coaching 5 engineers to PMP and ACMP certifications.
+
+## Academic Degrees
+
+- **Mini MBA, Business Administration & Operations** — London Institute of Business & Technology
+- **Master of Science (M.Sc.) in Neural Networks** — Mansoura University
+- **Bachelor of Applied Science (B.Sc.), Systems Analysis and Design** — Mansoura University
+
+## Certifications & Professional Licensure
+
+- **Saudi Council of Engineers (SCE)** — Registered Computer Information Systems Specialist (Valid through Aug 2027)
+- **PMP** — Project Management Professional (PMI)
+- **PRINCE2 Foundation** — Project Management (PeopleCert / AXELOS)
+- **Certified PMO Professional** (IABFM)
+- **ITIL 4 Leader** — Digital and IT Strategy (PeopleCert / AXELOS)
+- **COBIT 5 Foundation** — IT Governance (ISACA / COBIT)
+- **KPI Professional (KPIP)** (The KPI Institute)
+- **Certified OKR Professional** (The KPI Institute)
+- **ACMP** — Association of Change Management Professionals (Coach Level Experience)
+- **CPHIMS** — Certified Professional in Healthcare Information and Management Systems (HIMSS)
+
+## Publications & Thought Leadership
+
+- **Institute of Project Management (IPM)**: "The Algorithmic PMO: Stop Looking in the Rearview Mirror" — https://instituteprojectmanagement.com/blog/the-algorithmic-pmo/
+- **LinkedIn Newsletter**: "The Gate Review" — https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7531096907964702720
+- **SamehInsights.com Published Essays & Resources**:
+  - https://samehinsights.com/articles/ai-and-strategy-judgment — "Replacing your strategy and analytics teams with AI will wreck your decision-making."
+  - https://samehinsights.com/articles/the-ai-warning — "The 'Godfather of AI' Warns: 6 Shocking Truths About Our Future" (Arabic Resource: https://samehinsights.com/resources/6)
+  - https://samehinsights.com/articles/strategic-efficiency — "Value Engineering: The Strategic Blueprint for Vision 2030"
+  - https://samehinsights.com/articles/modern-leadership — "The Strategic Guide to Leading Multi-Generational Teams" (Arabic Resource: https://samehinsights.com/resources/diclmg2mfv)
+  - https://samehinsights.com/resources/operational-excellence — "Operational Excellence: The Ultimate Strategy for Efficiency and Quality"
+  - https://samehinsights.com/articles/from-excel-rollups-to-executive-scorecards — "If your executive dashboard starts in a spreadsheet, it is already late."
+  - https://samehinsights.com/articles/governance-does-not-slow-work — "The biggest lie in consulting is that governance slows work down."
+  - https://samehinsights.com/articles/why-pmos-fail-at-reporting-not-at-delivery — "Most portfolio problems are visible months before the status report says so."

@@ -25,8 +25,8 @@ Live GitHub Pages site: **[https://same7mousa-cmyk.github.io/](https://same7mous
    - Full Arabic executive translation with `dir="rtl"` layout and `IBM Plex Sans Arabic` typography (`?lang=ar`).
 4. **ATS-Clean Print-to-PDF Resume View**
    - Dedicated `@media print` stylesheet producing a clean A4 executive resume prominently displaying `https://samehinsights.com` and `/certificates`.
-5. **LinkedIn OpenGraph & Structured Metadata**
-   - Full `og:*`, Twitter card, and JSON-LD `Person` schema targeting `https://same7mousa-cmyk.github.io/` with custom OpenGraph SVG preview (`assets/og-preview.svg`).
+5. **LinkedIn OpenGraph (PNG) & Structured Machine-Readable Metadata**
+   - Full `og:*` (`image/png`, `1200x630` `assets/og-preview.png` for LinkedIn & X compatibility), favicon (`assets/favicon.png`), JSON-LD `Person` schema, [JSON Resume (`resume.json`)](https://same7mousa-cmyk.github.io/resume.json), [AI Recruiter Summary (`llms.txt`)](https://same7mousa-cmyk.github.io/llms.txt), and XML Sitemap (`sitemap.xml`).
 
 ---
 
@@ -48,9 +48,11 @@ You may optionally expose this GitHub Pages CV dossier under **`https://cv.sameh
 
 ## Repository Files
 
-- `index.html` — Semantic HTML5 portfolio shell, OpenGraph tags, ATS print header, and JSON-LD `Person` schema
+- `index.html` — Semantic HTML5 portfolio shell, OpenGraph PNG tags, ATS print header, and JSON-LD `Person` schema
 - `styles.css` — Executive theme, RTL rules, and ATS `@media print` resume styles
 - `app.js` — Bilingual (`en`/`ar`) verified CV data + track-matched `samehinsights.com` insights across all 3 tracks
-- `assets/og-preview.svg` — OpenGraph social preview card
+- `resume.json` — Standard JSON Resume v1.0.0 dossier for ATS & programmatic recruiters
+- `llms.txt` — Structured Markdown brief for AI recruiting agents & executive search tools
+- `sitemap.xml` & `robots.txt` — Search crawler & sitemap configuration
+- `assets/og-preview.png` (`1200x630`) & `assets/favicon.png` (`64x64`) — LinkedIn/X social preview card & site icon (plus vector `assets/og-preview.svg`)
 - `.nojekyll` — Disables Jekyll processing for fast static delivery on GitHub Pages
-- `robots.txt` — Search crawler configuration
