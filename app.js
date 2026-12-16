@@ -22,6 +22,7 @@
       ui: {
         topbarName: "Sameh Moussa",
         topbarSub: "Interactive Multi-Track Executive CV · Companion to SamehInsights.com",
+        navSprintsBtn: "Hire Me Remotely",
         langToggle: "العربية (AR)",
         printBtn: "Print ATS Resume / PDF",
         contactHeading: "Executive Links & Contact",
@@ -37,6 +38,10 @@
         experienceHeading: "Executive Experience",
         certsHeading: "Certifications & Licensure",
         eduHeading: "Education & Thought Leadership",
+        sprintsHeading: "Executive Sprints — Hire Me Remotely",
+        sprintsLead: "Fixed-scope, 3–7 day remote consulting sprints and weekly fractional leadership for KSA, GCC, European, and US organizations.",
+        sprintsCtaEmail: "Book a 15-Min Scoping Call (Email)",
+        sprintsCtaLinkedin: "Message on LinkedIn",
         insightsHeading: "Track-Matched Insights on SamehInsights.com",
         showcaseHeading: "Open-Source Playbooks & GitHub Showcase",
         footerText: "Eng. Sameh Moussa · Interactive Multi-Track Executive CV & Application Dossier — Companion to SamehInsights.com",
@@ -436,6 +441,60 @@
           url: SHARED.playbook + "/blob/main/frameworks/03-digital-transformation-tom-okr-scorecard.md",
           cta: "Open Framework"
         }
+      ],
+      sprints: [
+        {
+          duration: "5–7 Days · Fixed Scope",
+          price: "$1,250 – $2,500",
+          title: "Executive Power BI & Portfolio Scorecard Sprint",
+          desc: "Replace manual weekly Excel rollups with an automated C-suite KPI/OKR Power BI executive dashboard.",
+          deliverables: [
+            "Executive KPI / OKR data model & DAX scorecard architecture",
+            "Automated RAG & Steering Committee reporting pack (cuts prep from 5 to 2 days)",
+            "Handover walkthrough + documentation for internal analysts"
+          ],
+          cta: "Request Power BI Sprint",
+          url: "mailto:sameh@samehinsights.com?subject=Sprint%20Request%3A%20Executive%20Power%20BI%20Scorecard"
+        },
+        {
+          duration: "5 Days · Fixed Scope",
+          price: "$1,500 – $3,000",
+          title: "AI Governance & SDAIA / PDPL / NIST AI RMF Readiness Audit",
+          desc: "Rapid governance assessment and practical guardrails for enterprises adopting GenAI, Copilots, or Agentic AI.",
+          deliverables: [
+            "AI Risk Register mapped to NIST AI RMF, SDAIA, PDPL & ISO 31000",
+            "Human-in-the-Loop (HITL) & Agentic AI policy guardrails pack",
+            "90-day prioritized executive compliance & remediation roadmap"
+          ],
+          cta: "Request AI Governance Audit",
+          url: "mailto:sameh@samehinsights.com?subject=Sprint%20Request%3A%20AI%20Governance%20Readiness%20Audit"
+        },
+        {
+          duration: "7-Day Rescue or Weekly Retainer",
+          price: "$1,200 – $2,000 / wk",
+          title: "Fractional PMO Director / Stage-Gate Rescue Sprint",
+          desc: "Senior remote PMO governance leadership (5–10 hrs/week) or 1-week portfolio recovery for slipping initiatives.",
+          deliverables: [
+            "Supportive/Directive Stage-Gate Charter & RAID escalation matrix",
+            "Portfolio health diagnostic & capacity rebalancing plan",
+            "Board-ready Steering Committee executive decision deck"
+          ],
+          cta: "Book Fractional PMO",
+          url: "mailto:sameh@samehinsights.com?subject=Sprint%20Request%3A%20Fractional%20PMO%20Director"
+        },
+        {
+          duration: "3–5 Days · Per Proposal",
+          price: "$1,000 – $2,500",
+          title: "KSA Vision 2030 / DGA Qiyas / Healthcare IT RFP Bid Advisory",
+          desc: "Executive review, compliance gating, and value engineering for tech vendors bidding on Saudi public/healthcare tenders.",
+          deliverables: [
+            "Technical proposal red-team review against DGA, EXPRO, NCA & SDAIA gates",
+            "Delivery governance, SLA & ADKAR change-management sections",
+            "Executive summary & value-realization positioning for tender scoring"
+          ],
+          cta: "Request RFP Advisory",
+          url: "mailto:sameh@samehinsights.com?subject=Sprint%20Request%3A%20KSA%20RFP%20%26%20Bid%20Advisory"
+        }
       ]
     },
 
@@ -443,6 +502,7 @@
       ui: {
         topbarName: "سامح موسى",
         topbarSub: "سيرة ذاتية تنفيذية متعددة المسارات · مرافق لمنصة SamehInsights.com",
+        navSprintsBtn: "خدمات تنفيذية عن بُعد",
         langToggle: "English (EN)",
         printBtn: "طباعة السيرة الذاتية (PDF / ATS)",
         contactHeading: "الروابط التنفيذية والتواصل",
@@ -458,6 +518,10 @@
         experienceHeading: "الخبرات التنفيذية",
         certsHeading: "الشهادات المهنية والاعتمادات",
         eduHeading: "التعليم والقيادة الفكرية",
+        sprintsHeading: "خدمات تنفيذية سريعة عن بُعد (Executive Sprints)",
+        sprintsLead: "باقات استشارية محددة النطاق والتسليم خلال ٣ إلى ٧ أيام أو قيادة PMO جزئية أسبوعية عن بُعد للشركات في السعودية والخليج وأوروبا وأمريكا.",
+        sprintsCtaEmail: "احجز مكالمة تحديد نطاق (15 دقيقة)",
+        sprintsCtaLinkedin: "تواصل مباشرة عبر LinkedIn",
         insightsHeading: "مقالات ورؤى منشورة على SamehInsights.com",
         showcaseHeading: "أطر العمل التنفيذية ومستودعات GitHub",
         footerText: "م. سامح موسى · سيرة ذاتية تنفيذية متعددة المسارات — مرافق لمنصة SamehInsights.com",
@@ -871,6 +935,60 @@
           url: SHARED.playbook + "/blob/main/frameworks/03-digital-transformation-tom-okr-scorecard.md",
           cta: "استعراض الإطار"
         }
+      ],
+      sprints: [
+        {
+          duration: "٥–٧ أيام · نطاق محدد",
+          price: "$1,250 – $2,500",
+          title: "باقة لوحة القيادة التنفيذية (Power BI Scorecard Sprint)",
+          desc: "استبدال تقارير Excel الأسبوعية اليدوية بلوحة Power BI تنفيذية آلية لمؤشرات KPI/OKR والمحافظ.",
+          deliverables: [
+            "تصميم نموذج البيانات ومؤشرات DAX لبطاقة الأداء التنفيذية",
+            "حزمة تقارير اللجنة التوجيهية الآلية (تختصر الإعداد من ٥ إلى يومين)",
+            "جلسة تسليم وتوثيق كاملة لفريقك الداخلي"
+          ],
+          cta: "اطلب باقة Power BI",
+          url: "mailto:sameh@samehinsights.com?subject=Sprint%20Request%3A%20Executive%20Power%20BI%20Scorecard"
+        },
+        {
+          duration: "٥ أيام · نطاق محدد",
+          price: "$1,500 – $3,000",
+          title: "تدقيق جاهزية حوكمة الذكاء الاصطناعي (SDAIA / PDPL / NIST)",
+          desc: "تقييم سريع وضوابط عملية للشركات التي تتبنى الذكاء الاصطناعي التوليدي أو الوكلاء الذكيين.",
+          deliverables: [
+            "سجل مخاطر الذكاء الاصطناعي المتوافق مع NIST AI RMF وسدايا وPDPL",
+            "دليل ضوابط الإشراف البشري (HITL) وحوكمة الوكلاء الذكيين",
+            "خارطة طريق امتثال ومعالجة تنفيذية لمدة ٩٠ يوماً"
+          ],
+          cta: "اطلب تدقيق حوكمة AI",
+          url: "mailto:sameh@samehinsights.com?subject=Sprint%20Request%3A%20AI%20Governance%20Readiness%20Audit"
+        },
+        {
+          duration: "إنقاذ ٧ أيام أو عقد أسبوعي",
+          price: "$1,200 – $2,000 / أسبوع",
+          title: "قيادة PMO جزئية عن بُعد أو إنقاذ مشروع متعثر",
+          desc: "قيادة تنفيذية لحوكمة المحافظ (٥–١٠ ساعات أسبوعياً) أو تدخل إنقاذ سريع خلال أسبوع واحد.",
+          deliverables: [
+            "ميثاق بوابات المراحل (Stage-Gate) ومصفوفة تصعيد المخاطر RAID",
+            "تشخيص صحة المحفظة وإعادة توازن القدرات والموارد",
+            "عرض قرارات تنفيذي جاهز للجنة التوجيهية ومجلس الإدارة"
+          ],
+          cta: "احجز قيادة PMO جزئية",
+          url: "mailto:sameh@samehinsights.com?subject=Sprint%20Request%3A%20Fractional%20PMO%20Director"
+        },
+        {
+          duration: "٣–٥ أيام · لكل عرض",
+          price: "$1,000 – $2,500",
+          title: "استشارات وتأهيل العروض الفنية والمناقصات (رؤية ٢٠٣٠ / DGA)",
+          desc: "مراجعة فنية ورفع تنافسية عروض شركات التقنية والقطاع الصحي المتقدمة لمناقصات السعودية والخليج.",
+          deliverables: [
+            "مراجعة امتثال العرض الفني أمام بوابات DGA وEXPRO وNCA وسدايا",
+            "صياغة أقسام حوكمة التسليم وSLAs وإدارة التغيير ADKAR",
+            "تحسين الملخص التنفيذي وهندسة القيمة لرفع درجة التقييم الفني"
+          ],
+          cta: "اطلب مراجعة عرض فني",
+          url: "mailto:sameh@samehinsights.com?subject=Sprint%20Request%3A%20KSA%20RFP%20%26%20Bid%20Advisory"
+        }
       ]
     }
   };
@@ -930,6 +1048,7 @@
     // Topbar & Headings
     document.getElementById("topbar-name").textContent = ui.topbarName;
     document.getElementById("topbar-sub").textContent = ui.topbarSub;
+    document.getElementById("nav-sprints-btn").textContent = ui.navSprintsBtn;
     document.getElementById("lang-toggle-label").textContent = ui.langToggle;
     document.getElementById("print-btn-label").textContent = ui.printBtn;
     document.getElementById("contact-heading").textContent = ui.contactHeading;
@@ -944,6 +1063,10 @@
     document.getElementById("experience-heading").textContent = ui.experienceHeading;
     document.getElementById("certs-heading").textContent = ui.certsHeading;
     document.getElementById("edu-heading").textContent = ui.eduHeading;
+    document.getElementById("sprints-heading").textContent = ui.sprintsHeading;
+    document.getElementById("sprints-lead").textContent = ui.sprintsLead;
+    document.getElementById("sprints-cta-email").textContent = ui.sprintsCtaEmail;
+    document.getElementById("sprints-cta-linkedin").textContent = ui.sprintsCtaLinkedin;
     document.getElementById("insights-heading").textContent = ui.insightsHeading;
     document.getElementById("showcase-heading").textContent = ui.showcaseHeading;
     document.getElementById("footer-text").textContent = ui.footerText;
@@ -1061,6 +1184,30 @@
       }
       li.appendChild(createEl("span", "", en.sub));
       endList.appendChild(li);
+    });
+
+    // Executive Sprints — Hire Me Remotely
+    const sprintsGrid = document.getElementById("sprints-grid");
+    sprintsGrid.innerHTML = "";
+    (langPack.sprints || []).forEach(function (sp) {
+      const card = createEl("article", "sprint-card");
+      const top = createEl("div");
+      const meta = createEl("div", "sprint-meta");
+      meta.appendChild(createEl("span", "sprint-duration", sp.duration));
+      meta.appendChild(createEl("span", "sprint-price", sp.price));
+      top.appendChild(meta);
+      top.appendChild(createEl("h3", "", sp.title));
+      top.appendChild(createEl("p", "", sp.desc));
+      const ul = createEl("ul", "sprint-deliverables");
+      sp.deliverables.forEach(function (d) {
+        ul.appendChild(createEl("li", "", d));
+      });
+      top.appendChild(ul);
+      card.appendChild(top);
+      const cta = createEl("a", "btn", sp.cta);
+      cta.href = sp.url;
+      card.appendChild(cta);
+      sprintsGrid.appendChild(card);
     });
 
     // Track-Matched Insights on SamehInsights.com
