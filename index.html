@@ -105,7 +105,7 @@
   <header class="topbar no-print">
     <div class="container topbar-inner">
       <div class="brand">
-        <div class="brand-mark" aria-hidden="true">SM</div>
+        <img class="brand-avatar" src="./assets/sameh-avatar.png" alt="Eng. Sameh Moussa" width="42" height="42" />
         <div>
           <div class="brand-name" id="topbar-name">Sameh Moussa</div>
           <div class="brand-sub" id="topbar-sub">Interactive Multi-Track Executive CV · Companion to SamehInsights.com</div>
@@ -163,8 +163,13 @@
         <span class="eyebrow" id="hero-eyebrow">Executive Track · AI Governance</span>
         <div class="hero-grid">
           <div>
-            <h1 id="hero-name">Sameh Moussa</h1>
-            <p class="hero-role" id="hero-role"></p>
+            <div class="hero-identity">
+              <img class="hero-avatar no-print" src="./assets/sameh-avatar.png" alt="Eng. Sameh Moussa" width="84" height="84" />
+              <div>
+                <h1 id="hero-name">Sameh Moussa</h1>
+                <p class="hero-role" id="hero-role"></p>
+              </div>
+            </div>
             <p class="hero-summary" id="hero-summary"></p>
             <div class="meta-row" id="hero-meta"></div>
           </div>
@@ -210,6 +215,15 @@
       <div class="section-card">
         <h2 class="section-title" id="pillars-heading">Core Capabilities &amp; Frameworks</h2>
         <div class="two-col" id="pillars-grid"></div>
+      </div>
+    </section>
+
+    <!-- Flagship Executive Case Studies (Expandable) -->
+    <section class="section no-print" id="case-studies">
+      <div class="section-card">
+        <h2 class="section-title" id="cases-heading">Flagship Executive Case Studies</h2>
+        <p class="sprints-lead" id="cases-lead">Click any engagement below to inspect the challenge, governance architecture, and verified outcomes.</p>
+        <div class="cases-grid" id="cases-grid"></div>
       </div>
     </section>
 
@@ -277,5 +291,6 @@
   </footer>
 
   <script src="./app.js"></script>
+  <script src="./case-studies.js"></script>
 </body>
 </html>

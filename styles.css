@@ -99,17 +99,39 @@ a:hover {
   gap: 12px;
 }
 
-.brand-mark {
-  width: 40px;
-  height: 40px;
-  border-radius: 10px;
-  background: linear-gradient(135deg, var(--accent), var(--gold));
-  color: #06101e;
-  font-weight: 800;
-  font-size: 16px;
-  display: grid;
-  place-items: center;
-  letter-spacing: 0.5px;
+.brand-avatar {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid var(--gold);
+  box-shadow: 0 0 0 2px rgba(212, 175, 55, 0.18);
+  flex-shrink: 0;
+}
+
+.hero-identity {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin-bottom: 14px;
+}
+
+.hero-avatar {
+  width: 84px;
+  height: 84px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2.5px solid var(--gold);
+  box-shadow: 0 10px 26px rgba(2, 6, 23, 0.5), 0 0 0 4px rgba(20, 184, 166, 0.14);
+  flex-shrink: 0;
+}
+
+.hero-identity h1 {
+  margin: 0 0 4px;
+}
+
+.hero-identity .hero-role {
+  margin: 0;
 }
 
 .brand-name {
@@ -408,8 +430,105 @@ a:hover {
 
 .sprints-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+/* Flagship Executive Case Studies */
+.cases-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 16px;
+  align-items: start;
+}
+
+.case-card {
+  background: rgba(8, 18, 33, 0.62);
+  border: 1px solid var(--border);
+  border-top: 3px solid var(--gold);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  transition: border-color 0.18s ease, transform 0.18s ease;
+}
+
+.case-card:hover {
+  border-color: var(--accent);
+}
+
+.case-card[open] {
+  border-color: var(--accent);
+  background: rgba(14, 29, 52, 0.92);
+}
+
+.case-summary {
+  list-style: none;
+  cursor: pointer;
+  padding: 18px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.case-summary::-webkit-details-marker {
+  display: none;
+}
+
+.case-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.case-metric {
+  font-size: 0.78rem;
+  font-weight: 800;
+  color: var(--gold);
+  background: var(--gold-soft);
+  border: 1px solid rgba(212, 175, 55, 0.35);
+  border-radius: 999px;
+  padding: 3px 10px;
+}
+
+.case-toggle {
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--accent);
+}
+
+.case-title {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  line-height: 1.4;
+}
+
+.case-hook {
+  margin: 0;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  line-height: 1.5;
+}
+
+.case-body {
+  padding: 0 20px 18px;
+  border-top: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding-top: 14px;
+  font-size: 0.86rem;
+  color: var(--text-secondary);
+}
+
+.case-block strong {
+  display: block;
+  font-size: 0.76rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--accent);
+  margin-bottom: 3px;
 }
 
 .sprint-card {
@@ -624,14 +743,52 @@ a:hover {
   display: none;
 }
 
+@media (max-width: 960px) {
+  .cases-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
 @media (max-width: 860px) {
   .hero-grid,
   .track-switcher,
-  .two-col {
+  .two-col,
+  .sprints-grid {
     grid-template-columns: 1fr;
   }
   .hero-card {
     padding: 22px;
+  }
+}
+
+@media (max-width: 640px) {
+  .topbar-inner {
+    padding: 9px 0;
+    gap: 8px;
+  }
+  .brand-sub {
+    display: none;
+  }
+  .brand-avatar {
+    width: 34px;
+    height: 34px;
+  }
+  .topbar-actions {
+    gap: 6px;
+    width: 100%;
+    justify-content: space-between;
+  }
+  .topbar-actions .btn {
+    padding: 6px 10px;
+    font-size: 0.76rem;
+    flex: 1 1 auto;
+  }
+  .hero {
+    padding-top: 24px;
+  }
+  .hero-avatar {
+    width: 66px;
+    height: 66px;
   }
 }
 
